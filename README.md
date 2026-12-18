@@ -1,2 +1,2 @@
-# PO_1_web
-primer proyecto web
+# WEB
+proyecto web full-Stack
